@@ -18,3 +18,4 @@ if __name__ == "__main__":
     n = int(input("Enter a range to find the no of primes until that range:"))
     print(count_prime_upto(n))
 
+
