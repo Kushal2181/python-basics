@@ -1,4 +1,4 @@
-def squares_of_evens(nums):
+def squares_of_even_num(nums):
 
     """Gives the squares of even values of the list"""
 
@@ -10,7 +10,7 @@ def squares_of_evens(nums):
 if __name__ == "__main__":
 
     nums = list(map(int, input("Enter the values of the list:").split()))
-    print(squares_of_evens(nums))
+    print(squares_of_even_num(nums))
 
 
 #how the list comprehension is built

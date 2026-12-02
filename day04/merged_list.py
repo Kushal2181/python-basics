@@ -1,4 +1,4 @@
-def merged_list(a, b):
+def merged(a, b):
     """Returns a sorted list by merging two sorted lists"""
 
     i=0
@@ -27,4 +27,4 @@ if __name__ == "__main__":
     a = list(map(int, input("Enter the values of first list in sorted order:").split()))
     b = list(map(int, input("Enter the values of second list in sorted order:").split()))
 
-    print(merged_list(a,b))
+    print(merged(a,b))

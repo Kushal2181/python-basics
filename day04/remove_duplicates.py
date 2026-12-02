@@ -1,4 +1,4 @@
-def remove_duplicates(a):
+def remove_dupes(a):
     """Removes the duplicates from the list and gives a list without any duplicates"""
 
     result = []
@@ -14,7 +14,7 @@ def remove_duplicates(a):
 if __name__ == "__main__":
 
     a = list(map(int, input("Enter numbers separated by space: ").split()))
-    print(remove_duplicates(a))
+    print(remove_dupes(a))
         
 
 

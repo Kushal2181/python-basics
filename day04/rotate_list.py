@@ -1,4 +1,4 @@
-def rotate_list(nums, k):
+def shift_list(nums, k):
     """Shifts the list towards right side by a given value"""
 
     a = 0
@@ -15,5 +15,5 @@ if __name__ == "__main__":
     nums = list(map(int, input("Enter the elements of the list separated by space:").split()))
     k = int(input("Enter by what range the list should rotate:"))
 
-    print(rotate_list(nums,k))
+    print(shift_list(nums,k))
 
