@@ -1,4 +1,4 @@
-def count_even_odd(nums):
+def count_even_odd_nums(nums):
     """Counts the no of even and odd numbers in the given list"""
 
     i = 0
@@ -21,5 +21,5 @@ def count_even_odd(nums):
 if __name__ == "__main__":
 
     nums = list(map(int, input("Enter the values of the list:").split()))
-    print(count_even_odd(nums))
+    print(count_even_odd_nums(nums))
 

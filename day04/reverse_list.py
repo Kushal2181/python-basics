@@ -1,4 +1,4 @@
-def rotate_list(nums):
+def reverse(nums):
     """Shifts the list towards right side by a given value"""
 
     i = 1
@@ -21,5 +21,5 @@ if __name__ == "__main__":
 
     nums = list(map(int, input("Enter the elements of the list separated by space:").split()))
     
-    print(rotate_list(nums))
+    print(reverse(nums))
 
