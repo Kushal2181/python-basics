@@ -1,7 +1,7 @@
 #                                  ---------------- STRINGS AND THEIR OPERATIONS -----------------------
 
 
-"""
+
 
 from ntpath import join
 
@@ -22,9 +22,9 @@ print(message_3rd)
 
 #storing multiple lines or sentences in a single variable using triple quotes  and printing it
 print("\nstoring multiple lines or sentences in a single variable using triple quotes and printing it:")
-message_4th = The country with most population is India
+message_4th = """The country with most population is India
 and the economy of India is steadily growing
-by 6-7 percent every year
+by 6-7 percent every year"""
 print(message_4th)
 
 #printing the length or no of characters of data that is stored in variable
@@ -239,7 +239,7 @@ print("123".isdigit())
 print("abc".isalpha())
 print("a1".isalnum())  
 
-"""
+
 
 
 
