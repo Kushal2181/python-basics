@@ -1,4 +1,4 @@
-def anagram(word_1,word_2):
+def is_anagram(word_1,word_2):
 
     """Returns if the word is anagram or not"""
 
@@ -22,6 +22,6 @@ if __name__ == "__main__":
     word_1 = input("Enter the first word:").lower()
     word_2 = input("Enter the second word:").lower()
 
-    print(anagram(word_1,word_2))
+    print(is_anagram(word_1,word_2))
 
 

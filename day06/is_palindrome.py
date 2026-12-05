@@ -1,7 +1,9 @@
-def rev(word):
+def is_palindrome(word):
 
     """Returns the reverse of the given string"""
 
+    word = word.lower()
+    word = word.replace(" ","")
     
     reversed_text = ""
 
@@ -15,9 +17,9 @@ def rev(word):
 
 if __name__ == "__main__":
 
-    word = input("Enter a word:").lower()
-    word = word.replace(" ", "")
-    if rev(word):
+    word = input("Enter a word:")
+
+    if is_palindrome(word):
         print("It is a palindrome")
     else:
         print("It is not a palindrome")

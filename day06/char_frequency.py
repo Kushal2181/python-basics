@@ -1,4 +1,4 @@
-def frequency(word):
+def char_frequency(word):
 
     """Returns each character frequency in the given word"""
 
@@ -14,4 +14,4 @@ def frequency(word):
 if __name__ == "__main__":
 
     word = input("Enter the word:")
-    print(frequency(word))
+    print(char_frequency(word))
